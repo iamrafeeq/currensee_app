@@ -3,8 +3,7 @@ import 'package:http/http.dart' as http;
 
 class GroqService {
 
-  // Set GROQ_API_KEY in your environment or replace this with your key locally (do not commit the key)
-  static const String _apiKey = String.fromEnvironment('GROQ_API_KEY', defaultValue: '');
+  static const String _apiKey = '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';
 
   static const String _url =
       'https://api.groq.com/openai/v1/chat/completions';
