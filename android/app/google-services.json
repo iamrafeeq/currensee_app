@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "532391788878",
+    "project_id": "currensee-new",
+    "storage_bucket": "currensee-new.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:532391788878:android:651fafcc4bb571f7275e1f",
+        "android_client_info": {
+          "package_name": "com.example.currensee_new"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAH3BQy4A9KRBLDVhC6Ip79flgUz2Y59mE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
